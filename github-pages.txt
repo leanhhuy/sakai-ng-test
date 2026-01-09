@@ -1,0 +1,4 @@
+
+ng add angular-cli-ghpages
+
+ng deploy --base-href "https://leanhhuy.github.io/sakai-ng-test/"
